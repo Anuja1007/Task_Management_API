@@ -55,7 +55,7 @@ Clone the repository:
 
 ```bash
 git clone <repository-url>
-cd task-management-api
+cd Task_Management_API
 ```
 
 Install dependencies:
